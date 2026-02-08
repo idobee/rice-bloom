@@ -37,7 +37,9 @@ export function Navbar() {
 
                 {/* CTA Button */}
                 <Link
-                    href="#order"
+                    href="https://www.idobe.asia"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="px-6 py-2 border border-white/20 hover:border-brand-gold hover:text-brand-gold rounded-full transition-all duration-300 hover:bg-brand-gold/5"
                 >
                     {t.nav.order}

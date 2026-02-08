@@ -50,7 +50,7 @@ export function CTA() {
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.8, duration: 1 }}
                 >
-                    <Link href="#" className="relative group inline-block">
+                    <Link href="https://www.idobe.asia" target="_blank" rel="noopener noreferrer" className="relative group inline-block">
                         {/* Glow Effect */}
                         <div className="absolute -inset-1 bg-gradient-to-r from-brand-gold/50 to-amber-600/50 rounded-full blur opacity-50 group-hover:opacity-100 transition duration-1000 group-hover:duration-200" />
 
